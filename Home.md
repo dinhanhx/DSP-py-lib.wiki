@@ -1,12 +1,17 @@
 # Welcome to the DSP-py-lib wiki!
 I am really lazy to write full wiki.
+## Index
+- [Basic signals]()
+## 1. Some imports
 ```Python
 import dsp_py as dp # DSP-py-lib of course
 import numpy as np # A free-matlab-like package
 import matplotlib.pyplot as plt # Use plt.stem() to plot signals in discrete domain
 
 # Tip: use type() to check the output
-
+```
+## 2. Basic signals
+```Python
 x, n = dp.Delta(n0, lb, rb)
 # n0 is where Delta == 1
 # from left bound (lb) to right bound (rb)
@@ -37,7 +42,9 @@ x, n = dp.Cos(A, w, p, lb, rb)
 # A is amplitude
 # w is omega
 # p is phase
-
+```
+## 3. Operations
+```Python
 x, n = dp.Add(x1, n1, x2, n2)
 # x(n) = x1(n) + x2(n)
 # x1 and n1 are illumination of first signal
@@ -68,7 +75,9 @@ x, n = dp.Correlate(x1, n1, x2, n2)
 x_odd, x_even = dp.OddEvenSyn(x)
 # x is illumination of a signal
 # The output's n is same with the input's
-
+```
+## 4. Fourier Transform and related functions
+```Python
 X, w = dp.DTFT(x, n, range, num)
 # x and n are representation of signal in time domain
 # range = [lbw, rbw] of w (omega)
@@ -80,7 +89,9 @@ H, w = dp.FreqRespDE(x_coeff, y_coeff, range, num)
 # num is number of equispaced points from lbw to rbw
 # x_coeff is numpy array of coefficients of x(n)
 # y_coeff is numpy array of coefficients of y(n)
-
+```
+## 5. Z Transform and related functions
+```Python
 X, w = dp.DTZT(x, n, rangeW, numW, rangeR, numR)
 # x and n are representation of signal in time domain
 # rangeW = [lbw, rbw] of w (omega)
@@ -97,4 +108,15 @@ H, w = dp.ZRespDE(x_coeff, y_coeff, rangeW, numW, rangeR, numR)
 # numR is number of equispaced points from lbr to rbr
 # x_coeff is numpy array of coefficients of x(n)
 # y_coeff is numpy array of coefficients of y(n)
+```
+## 6. Ultilisation
+```Python
+from dsp_py.Utilisation import Fill
+x, n = Fill(x, n)
+# Add meaningful zeros to x
+# Also expand n till n == 0
+
+from dsp_py.Utilisation import PrintSignal
+PrintSignal(x, n):
+# Print x and x(0) is colored green
 ```
