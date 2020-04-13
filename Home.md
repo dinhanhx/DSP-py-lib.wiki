@@ -1,7 +1,10 @@
 # Welcome to the DSP-py-lib wiki!
-I am really lazy to write full wiki.
 ## Index
-- [Basic signals]()
+- [Basic signals](#2-basic-signals)
+- [Operations](#3-operations)
+- [Fourier](#4-fourier-transform-and-related-functions)
+- [Z](#5-z-transform-and-related-functions)
+- [Ultilisation](#6-ultilisation)
 ## 1. Some imports
 ```Python
 import dsp_py as dp # DSP-py-lib of course
