@@ -95,7 +95,7 @@ H, w = dp.FreqRespDE(x_coeff, y_coeff, range, num)
 ```
 ## 5. Z Transform and related functions
 ```Python
-X, w = dp.DTZT(x, n, rangeW, numW, rangeR, numR)
+X, w, r = dp.DTZT(x, n, rangeW, numW, rangeR, numR)
 # x and n are representation of signal in time domain
 # rangeW = [lbw, rbw] of w (omega)
 # numW is number of equispaced points from lbw to rbw
@@ -103,7 +103,7 @@ X, w = dp.DTZT(x, n, rangeW, numW, rangeR, numR)
 # numR is number of equispaced points from lbr to rbr
 # DTZT is more general than DTFT
 
-H, w = dp.ZRespDE(x_coeff, y_coeff, rangeW, numW, rangeR, numR)
+H, w, r = dp.ZRespDE(x_coeff, y_coeff, rangeW, numW, rangeR, numR)
 # Z Respone from Difference Equation
 # rangeW = [lbw, rbw] of w (omega)
 # numW is number of equispaced points from lbw to rbw
