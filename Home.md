@@ -81,33 +81,33 @@ x_odd, x_even = dp.OddEvenSyn(x)
 ```
 ## 4. Fourier Transform and related functions
 ```Python
-X, w = dp.DTFT(x, n, range, num)
+X, w = dp.DTFT(x, n, interval, num)
 # x and n are representation of signal in time domain
-# range = [lbw, rbw] of w (omega)
+# interval = [lbw, rbw] of w (omega)
 # num is number of equispaced points from lbw to rbw
 
-H, w = dp.FreqRespDE(x_coeff, y_coeff, range, num)
+H, w = dp.FreqRespDE(x_coeff, y_coeff, interval, num)
 # Frequency Response from Difference Equation
-# range = [lbw, rbw] of w (omega)
+# interval = [lbw, rbw] of w (omega)
 # num is number of equispaced points from lbw to rbw
 # x_coeff is numpy array of coefficients of x(n)
 # y_coeff is numpy array of coefficients of y(n)
 ```
 ## 5. Z Transform and related functions
 ```Python
-X, w, r = dp.DTZT(x, n, rangeW, numW, rangeR, numR)
+X, w, r = dp.DTZT(x, n, intervalW, numW, intervalR, numR)
 # x and n are representation of signal in time domain
-# rangeW = [lbw, rbw] of w (omega)
+# intervalW = [lbw, rbw] of w (omega)
 # numW is number of equispaced points from lbw to rbw
-# rangeR = [lbr, rbr] of r (radius)
+# intervalR = [lbr, rbr] of r (radius)
 # numR is number of equispaced points from lbr to rbr
 # DTZT is more general than DTFT
 
-H, w, r = dp.ZRespDE(x_coeff, y_coeff, rangeW, numW, rangeR, numR)
+H, w, r = dp.ZRespDE(x_coeff, y_coeff, intervalW, numW, intervalR, numR)
 # Z Respone from Difference Equation
-# rangeW = [lbw, rbw] of w (omega)
+# intervalW = [lbw, rbw] of w (omega)
 # numW is number of equispaced points from lbw to rbw
-# rangeR = [lbr, rbr] of r (radius)
+# intervalR = [lbr, rbr] of r (radius)
 # numR is number of equispaced points from lbr to rbr
 # x_coeff is numpy array of coefficients of x(n)
 # y_coeff is numpy array of coefficients of y(n)
