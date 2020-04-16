@@ -1,3 +1,5 @@
+# OUTDATED
+
 # Welcome to the DSP-py-lib wiki!
 ## Index
 - [Basic signals](#2-basic-signals)
